@@ -44,7 +44,7 @@ URL options: `?example=roman`, `?project=<url of a project JSON>`, `?present` (s
 
 ## Deploy
 
-`.github/workflows/deploy.yml` builds and publishes to GitHub Pages on every push to `main`. In the repository settings, set **Pages → Source** to **GitHub Actions**. Because the repository is private, Pages needs a GitHub plan that allows Pages for private repositories. Otherwise, make the repository public, or host `dist/` on any static host (Netlify, Cloudflare Pages, Vercel).
+`.github/workflows/deploy.yml` builds and publishes to GitHub Pages on every push to `main`. In the repository settings, set **Pages → Source** to **GitHub Actions**. The site is fully static, so `dist/` can also go on any static host (Netlify, Cloudflare Pages, Vercel).
 
 ## How it is built
 
