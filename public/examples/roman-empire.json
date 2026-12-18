@@ -1,0 +1,203 @@
+{
+  "version": 1,
+  "title": "The Roman Empire",
+  "description": "From a city-state on the Tiber to an empire around the Mediterranean, and its survival in the East until 1453. Borders are approximate snapshots from the historical-basemaps dataset.",
+  "timeline": { "start": -753, "end": 1453, "year": -509 },
+  "view": { "mode": "globe", "camera": { "lon": 16, "lat": 36, "zoom": 1.5 }, "projection": "naturalEarth" },
+  "layers": { "borders": "historical", "provinces": false, "cities": false, "rivers": true, "graticule": true, "labels": true, "yearBadge": true, "captions": true },
+  "behaviour": { "playSpeed": 40 },
+  "theme": { "preset": "soft" },
+  "territories": [
+    {
+      "id": "rome",
+      "name": "Rome",
+      "color": "#c2463a",
+      "opacity": 0.45,
+      "from": -509,
+      "to": 476,
+      "historical": ["Rome", "Roman Republic", "Roman Empire", "Western Roman Empire", "Rome (Constantinus)", "Rome (Diocletianus)", "Rome (Galerius)", "Rome (Maximian)"],
+      "description": "The Roman Republic (509–27 BC) and the Roman Empire, in the West until 476."
+    },
+    {
+      "id": "byzantium",
+      "name": "Eastern Roman Empire",
+      "color": "#7b4fc9",
+      "opacity": 0.42,
+      "from": 395,
+      "to": 1453,
+      "historical": ["Eastern Roman Empire", "Byzantine Empire"],
+      "description": "The eastern half of the empire, ruled from Constantinople. Later called the Byzantine Empire."
+    },
+    {
+      "id": "carthage",
+      "name": "Carthage",
+      "color": "#d99a2b",
+      "opacity": 0.38,
+      "from": -509,
+      "to": -146,
+      "historical": ["Carthaginian Empire", "Carthage"],
+      "description": "Phoenician sea power of the western Mediterranean and Rome's great rival in the Punic Wars."
+    }
+  ],
+  "markers": [
+    { "id": "m-rome", "name": "Rome", "lon": 12.4964, "lat": 41.9028, "shape": "star", "size": 6, "color": "#c2463a", "description": "Traditionally founded in 753 BC." },
+    { "id": "m-carthage", "name": "Carthage", "lon": 10.3233, "lat": 36.8528, "to": -146, "color": "#d99a2b" },
+    { "id": "m-constantinople", "name": "Constantinople", "lon": 28.9784, "lat": 41.0082, "from": 330, "shape": "star", "size": 6, "color": "#7b4fc9", "description": "Refounded by Constantine in 330 as the new capital." },
+    { "id": "m-alexandria", "name": "Alexandria", "lon": 29.9187, "lat": 31.2001, "from": -331 },
+    { "id": "m-athens", "name": "Athens", "lon": 23.7275, "lat": 37.9838 },
+    { "id": "m-ravenna", "name": "Ravenna", "lon": 12.1997, "lat": 44.4184, "from": 402, "to": 476, "description": "Capital of the Western Empire from 402." },
+    { "id": "m-hadrian", "name": "Hadrian's Wall", "lon": -2.33, "lat": 55.0, "from": 122, "to": 410, "shape": "square", "size": 4 }
+  ],
+  "routes": [
+    {
+      "id": "hannibal",
+      "name": "Hannibal's march",
+      "points": [[-0.98, 37.6], [0.52, 40.81], [2.17, 41.39], [3.0, 42.45], [4.81, 43.95], [6.7, 45.2], [7.68, 45.07], [9.6, 45.03], [12.1, 43.15], [16.13, 41.31]],
+      "from": -218,
+      "to": -216,
+      "until": -201,
+      "color": "#d99a2b",
+      "width": 2.5,
+      "style": "dashed",
+      "description": "From New Carthage over the Pyrenees and the Alps into Italy, to victory at Cannae in 216 BC."
+    },
+    {
+      "id": "visigoths",
+      "name": "Visigoths",
+      "points": [[25.5, 43.6], [22.94, 40.64], [21.0, 39.6], [13.37, 45.77], [12.4964, 41.9028]],
+      "from": 395,
+      "to": 410,
+      "until": 430,
+      "color": "#4a6fa5",
+      "width": 2.2,
+      "description": "Under Alaric, from the Danube through the Balkans into Italy, sacking Rome in 410."
+    },
+    {
+      "id": "vandals",
+      "name": "Vandals",
+      "points": [[-5.6, 36.0], [3.06, 36.75], [10.3233, 36.8528], [12.4964, 41.9028]],
+      "from": 429,
+      "to": 455,
+      "until": 470,
+      "color": "#3f8a6e",
+      "width": 2.2,
+      "description": "Across the Strait of Gibraltar in 429, Carthage taken in 439, Rome sacked in 455."
+    }
+  ],
+  "events": [
+    { "year": -753, "title": "Founding of Rome", "description": "The traditional date for the founding of the city by Romulus.", "lon": 12.4964, "lat": 41.9028 },
+    { "year": -509, "title": "The Republic", "description": "The last king is expelled and Rome becomes a republic governed by elected consuls." },
+    { "year": -264, "title": "First Punic War", "description": "Rome and Carthage go to war over Sicily.", "lon": 14.0, "lat": 37.5 },
+    { "year": -218, "title": "Hannibal crosses the Alps", "description": "The Carthaginian general invades Italy from the north.", "lon": 6.7, "lat": 45.2 },
+    { "year": -146, "title": "Carthage destroyed", "description": "Rome razes Carthage and Corinth in the same year, ending rivalry in the Mediterranean.", "lon": 10.3233, "lat": 36.8528 },
+    { "year": -49, "title": "Caesar crosses the Rubicon", "description": "Civil war begins.", "lon": 12.4, "lat": 44.1 },
+    { "year": -44, "title": "Caesar assassinated", "description": "Julius Caesar is killed in the Senate on the Ides of March.", "lon": 12.4964, "lat": 41.9028 },
+    { "year": -31, "title": "Battle of Actium", "description": "Octavian defeats Antony and Cleopatra.", "lon": 20.73, "lat": 38.95 },
+    { "year": -27, "title": "Augustus", "description": "Octavian takes the name Augustus: the beginning of the Empire." },
+    { "year": 9, "title": "Teutoburg Forest", "description": "Three legions are destroyed in Germania; the Rhine becomes the frontier.", "lon": 8.1, "lat": 52.4 },
+    { "year": 117, "title": "Greatest extent", "description": "Under Trajan the empire reaches its largest size." },
+    { "year": 122, "title": "Hadrian's Wall", "description": "Construction begins across northern Britain.", "lon": -2.33, "lat": 55.0 },
+    { "year": 212, "title": "Citizenship for all", "description": "The Constitutio Antoniniana makes nearly all free inhabitants Roman citizens." },
+    { "year": 293, "title": "The Tetrarchy", "description": "Diocletian divides rule between four emperors." },
+    { "year": 330, "title": "Constantinople", "description": "Constantine dedicates his new capital on the Bosporus.", "lon": 28.9784, "lat": 41.0082 },
+    { "year": 395, "title": "East and West", "description": "After Theodosius I dies, the empire is permanently divided between his sons." },
+    { "year": 410, "title": "Sack of Rome", "description": "The Visigoths under Alaric sack the city.", "lon": 12.4964, "lat": 41.9028 },
+    { "year": 455, "title": "Vandals sack Rome", "lon": 12.4964, "lat": 41.9028 },
+    { "year": 476, "title": "End of the Western Empire", "description": "Odoacer deposes Romulus Augustulus, the last emperor in the West.", "lon": 12.1997, "lat": 44.4184 },
+    { "year": 533, "title": "Justinian's reconquest", "description": "Belisarius retakes North Africa, then Italy.", "lon": 10.3233, "lat": 36.8528 },
+    { "year": 1204, "title": "Fourth Crusade", "description": "Crusaders sack Constantinople.", "lon": 28.9784, "lat": 41.0082 },
+    { "year": 1453, "title": "Fall of Constantinople", "description": "The Ottoman Empire takes the city. The Roman state ends after more than two thousand years.", "lon": 28.9784, "lat": 41.0082 }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "title": "The Roman Empire",
+      "caption": "From a city-state on the Tiber to a power around the whole Mediterranean, and its survival in the East until 1453.",
+      "year": -500,
+      "mode": "globe",
+      "camera": { "lon": 16, "lat": 36, "zoom": 1.5 },
+      "duration": 2000,
+      "hold": 4500
+    },
+    {
+      "id": "s2",
+      "title": "A republic among rivals",
+      "caption": "Around 500 BC Rome is one city in central Italy. Carthage rules the sea lanes of the western Mediterranean.",
+      "year": -500,
+      "mode": "flat",
+      "bbox": [-10, 28, 30, 48],
+      "highlight": ["rome", "carthage"],
+      "duration": 2600,
+      "hold": 4500
+    },
+    {
+      "id": "s3",
+      "title": "Hannibal's war",
+      "caption": "In 218 BC Hannibal marches from Spain over the Alps and destroys Roman armies in Italy. Rome survives and wins.",
+      "year": -216,
+      "bbox": [-6, 35, 19, 47],
+      "highlight": ["carthage"],
+      "duration": 3200,
+      "hold": 5000
+    },
+    {
+      "id": "s4",
+      "title": "From Republic to Empire",
+      "caption": "Conquests in Greece, Gaul and the East bring civil wars. In 27 BC Augustus becomes the first emperor.",
+      "year": -27,
+      "fit": "rome",
+      "highlight": ["rome"],
+      "duration": 3000,
+      "hold": 4500
+    },
+    {
+      "id": "s5",
+      "title": "The greatest extent",
+      "caption": "Under Trajan, around AD 117, the empire stretches from Britain to Mesopotamia: some 60 million people.",
+      "year": 117,
+      "fit": "rome",
+      "highlight": ["rome"],
+      "duration": 3000,
+      "hold": 5000
+    },
+    {
+      "id": "s6",
+      "title": "East and West",
+      "caption": "From 395 the empire is ruled as two halves: the West from Milan and Ravenna, the East from Constantinople.",
+      "year": 400,
+      "bbox": [-10, 25, 45, 55],
+      "highlight": ["rome", "byzantium"],
+      "duration": 3000,
+      "hold": 5000
+    },
+    {
+      "id": "s7",
+      "title": "The fall of the West",
+      "caption": "Goths and Vandals sack Rome in 410 and 455. In 476 the last western emperor is deposed.",
+      "year": 476,
+      "bbox": [-10, 30, 30, 50],
+      "duration": 3600,
+      "hold": 5000
+    },
+    {
+      "id": "s8",
+      "title": "Byzantium",
+      "caption": "The eastern empire lasts another thousand years, a Greek-speaking Christian state centred on Constantinople.",
+      "year": 1000,
+      "fit": "byzantium",
+      "highlight": ["byzantium"],
+      "duration": 3200,
+      "hold": 5000
+    },
+    {
+      "id": "s9",
+      "title": "1453",
+      "caption": "Ottoman forces take Constantinople on 29 May 1453. The Roman state ends.",
+      "year": 1453,
+      "mode": "globe",
+      "camera": { "lon": 28.98, "lat": 41.0, "zoom": 7 },
+      "duration": 3400,
+      "hold": 5000
+    }
+  ]
+}
